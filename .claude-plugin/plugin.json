@@ -1,0 +1,12 @@
+{
+  "name": "declutter-genie",
+  "version": "1.0.0",
+  "description": "Inventory analysis and decluttering assistant — import a household/possession inventory in any format, then identify discards, duplicates, resale targets, donation targets (geo-aware), insurance-worthy items, and generate throw-out / giveaway lists as CSV or PDF.",
+  "author": {
+    "name": "Daniel Rosehill",
+    "url": "https://github.com/danielrosehill"
+  },
+  "repository": "https://github.com/danielrosehill/Claude-Declutter-Genie-Plugin",
+  "license": "MIT",
+  "keywords": ["inventory", "decluttering", "possessions", "donation", "resale", "insurance", "household"]
+}
